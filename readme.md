@@ -1,4 +1,7 @@
-# PortaSegura 🛡️
+# PortaSegura 
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
 
 **PortaSegura** é um sistema de autenticação e gerenciamento de usuários em linha de comando (CLI) desenvolvido em Python, com foco em boas práticas de segurança da informação e armazenamento seguro de credenciais.
 
@@ -52,7 +55,7 @@
 
 ---
 
-## 📁 Estrutura do Código
+## Estrutura do Código
 
 | Função | Descrição |
 | :--- | :--- |
@@ -64,6 +67,6 @@
 
 ---
 
-## 📄 Licença
+## Licença
 
 Este projeto é de uso livre para fins acadêmicos e de aprendizado.
